@@ -1,0 +1,44 @@
+OpenDev JS SDK 商业许可协议（适用于 @zinben-opendev/opendev-account 与 @zinben-opendev/opendev-payment）（草案，待法务确认）
+OpenDev JS SDK Commercial License (for @zinben-opendev/opendev-account and @zinben-opendev/opendev-payment) (DRAFT, pending legal review)
+
+版权所有 (c) 2026 [许可方主体名称]。保留所有权利。
+Copyright (c) 2026 [Licensor legal name]. All rights reserved.
+
+1. 定义
+   "本软件"指本 npm 包及其编译产物（包括 dist 目录、CDN 浏览器脚本），统称 SDK。
+   "许可方"指 [许可方主体名称]。
+   "OpenDev 服务"指许可方提供的 OpenDev 平台及相关接口。
+   "被许可方"指获得本许可并在其应用中使用 SDK 的个人或组织。
+
+2. 授予许可
+   许可方授予被许可方非独占、不可转让、可撤销的许可，允许被许可方在其自有应用中集成和使用 SDK，
+   以调用 OpenDev 服务。
+
+3. 限制
+   除非法律另有明确允许，被许可方不得：
+   (a) 再分发、转售、出租、出借或以其他方式向第三方提供 SDK 或其任何副本、修改版本；
+   (b) 对 SDK 进行反向工程、反编译或反汇编，或尝试获取其源代码（法律明确禁止此限制的情形除外）；
+   (c) 删除或修改 SDK 中的版权、商标或许可声明；
+   (d) 利用 SDK 开发与 OpenDev 服务功能相同或相近的替代服务，或绕过 OpenDev 服务的鉴权、计费或风控机制；
+   (e) 违反 OpenDev 服务条款的方式使用 SDK。
+
+4. 知识产权
+   SDK 及其所有知识产权归许可方所有。本许可不构成对任何商标、字号或服务标记的授权。
+
+5. 服务依赖
+   SDK 仅在与 OpenDev 服务配合使用时有效。许可方可以按照 OpenDev 服务条款调整、暂停或终止相关服务。
+
+6. 免责声明
+   SDK 按"现状"提供，不附带任何明示或默示的担保，包括适销性、特定用途适用性和非侵权担保。
+
+7. 责任限制
+   在适用法律允许的最大范围内，许可方不对因使用或无法使用 SDK 产生的任何间接、附带、特殊或后果性损失承担责任。
+
+8. 终止
+   被许可方违反本许可的任一条款，本许可自动终止。终止后，被许可方应停止使用并删除 SDK 的所有副本。
+
+9. 适用法律与争议解决
+   [待法务确认：适用法律与争议管辖地]
+
+10. 非开源软件
+   SDK 为专有软件，不适用任何开源许可证。
