@@ -29,9 +29,7 @@ npm i https://github.com/zinben-opendev/opendev-js-sdk/releases/download/payment
 
 ## 许可
 
-本 SDK 采用**自定义商业许可**，见 [LICENSE](LICENSE)。允许在自有应用中集成并调用 OpenDev 服务；禁止再分发、反向工程、移除声明及开发替代服务。
-
-> 本仓库中的 MIT 许可仅适用于其他历史仓库的产物，与本 SDK 无关。
+[MIT](LICENSE)。SDK 需配合 OpenDev 服务使用，服务的使用受 OpenDev 服务条款约束。
 
 ## 支持
 
